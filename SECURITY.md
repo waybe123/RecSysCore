@@ -1,0 +1,1 @@
+Report vulnerabilities privately to the maintainer. Use trusted, size-limited inputs and checkpoints only. Never submit personal data.

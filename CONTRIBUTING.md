@@ -1,0 +1,1 @@
+Install with `pip install -e ".[dev]"`. Run ruff check, pytest and the benchmark. Include a failing test for regressions.

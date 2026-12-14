@@ -1,0 +1,1 @@
+Run recsyscore benchmark @configs/demo.json from the repository root. Outputs overwrite summary.json and plots. Timings in seconds. Memory in decimal MB (Windows process peak working set, RSS snapshot elsewhere).
